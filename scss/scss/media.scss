@@ -1,0 +1,150 @@
+@import 'colors.scss';
+
+window.media-window {
+  background-color: transparent;
+
+  .container {
+    background-color: transparent;
+  }
+}
+
+.player {
+  padding: 6px;
+  border-radius: $radius;
+  transition: background 0.3s ease;
+
+  // Content Section
+  .content {
+    min-width: 280px;
+  }
+
+  // Header Section
+  .header {
+    margin-bottom: 3px;
+
+    .info {
+      .primary {
+        color: $fg-color;
+        font-size: 11px;
+        font-weight: 600;
+      }
+
+      .secondary {
+        color: rgba(169, 177, 214, 0.7);
+        font-size: 9px;
+      }
+    }
+
+    .controls {
+      .btn {
+        background-color: transparent;
+        border: 1px solid $fg-color;
+        border-radius: 50%;
+        min-width: 26px;
+        min-height: 26px;
+        transition: all 0.15s ease;
+
+        &:hover {
+          background-color: rgba(169, 177, 214, 0.1);
+          transform: scale(1.08);
+        }
+
+        &:active {
+          transform: translate(1px, 1px) scale(1);
+        }
+
+        &:disabled {
+          opacity: 0.3;
+          border-color: rgba(169, 177, 214, 0.3);
+        }
+
+        image {
+          color: $fg-color;
+          -gtk-icon-size: 13px;
+        }
+
+        &.play {
+          background-color: $active-bg;
+          border-color: $active-bg;
+          min-width: 32px;
+          min-height: 32px;
+
+          image {
+            color: $active-fg;
+            -gtk-icon-size: 16px;
+          }
+
+          &:hover {
+            background-color: lighten($active-bg, 5%);
+            border-color: lighten($active-bg, 5%);
+          }
+
+          &:disabled {
+            background-color: rgba(122, 162, 247, 0.3);
+            border-color: rgba(122, 162, 247, 0.3);
+            opacity: 1;
+          }
+        }
+      }
+    }
+  }
+
+  // Progress Section (includes waveform)
+  .progress-section {
+    margin-top: 2px;
+
+    .waveform-container {
+      margin-bottom: 2px;
+      min-height: 22px;
+
+      .waveform {
+        min-height: 40px; 
+        .bar {
+          background-color: rgba(169, 177, 214, 0.25);
+          border-radius: 2px;
+          transition: background-color 0.2s ease;
+          min-width: 4px;
+          min-height: 4px;
+
+          &.active {
+            background-color: $active-bg;
+          }
+        }
+      }
+    }
+
+    .slider {
+      min-height: 3px;
+      margin-bottom: 1px;
+      
+      trough {
+        background-color: rgba(169, 177, 214, 0.2);
+        border-radius: 2px;
+        min-height: 3px;
+
+        highlight {
+          background-color: $active-bg;
+          border-radius: 2px;
+        }
+
+        slider {
+          background-color: $active-bg;
+          border: 2px solid $active-fg;
+          border-radius: 50%;
+          min-width: 9px;
+          min-height: 9px;
+          margin: -3px;
+          box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+        }
+      }
+    }
+
+    .time {
+      .label {
+        color: rgba(169, 177, 214, 0.8);
+        font-size: 8px;
+        font-weight: 500;
+      }
+    }
+  }
+}

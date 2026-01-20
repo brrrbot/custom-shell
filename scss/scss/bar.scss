@@ -1,0 +1,28 @@
+window.Bar {
+  background-color: transparent;
+  color: $fg-color;
+
+  // Bar Container
+  >centerbox {
+    background-color: $bg-color;
+    border: 2px solid $fg-color;
+    border-radius: 12px;
+    box-shadow: 3px 3px 0px $fg-color;
+    margin: 8px;
+  }
+
+  button {
+    border-radius: 6px;
+    margin: 2px;
+    transition: transform 0.1s ease;
+    background: $bg-color;
+
+    &:hover {
+      background-color: lighten($bg-color, 10%);
+    }
+
+    &:active {
+      transform: translate(1px, 1px);
+    }
+  }
+}

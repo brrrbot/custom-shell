@@ -1,0 +1,35 @@
+// --- GTK Calendar Styling ---
+// The Calendar now acts as the "Card" itself
+calendar {
+  background-color: $bg-color;
+  color: $fg-color;
+  border: 2px solid $fg-color;
+  border-radius: 12px;
+
+  // This creates the 3D card look
+  box-shadow: 3px 3px 0px $fg-color;
+  margin: 10px; // Margin ensures the shadow doesn't get clipped by the popover bounds
+  padding: 5px;
+
+  .header {
+    background: transparent;
+    color: $fg-color;
+    font-weight: bold;
+    border: none;
+  }
+
+  &:selected {
+    background-color: $active-bg;
+    color: $active-fg;
+    border-radius: 4px;
+  }
+
+  &.highlight {
+    color: $active-bg;
+    font-weight: 900;
+  }
+
+  &:indeterminate {
+    color: rgba($fg-color, 0.4);
+  }
+}

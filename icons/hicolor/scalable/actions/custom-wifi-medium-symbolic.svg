@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="24"
+   height="24"
+   viewBox="0 0 24 24"
+   fill="none"
+   stroke="currentColor"
+   stroke-width="2"
+   stroke-linecap="round"
+   stroke-linejoin="round"
+   class="lucide lucide-wifi-high-icon lucide-wifi-high"
+   version="1.1"
+   id="svg3"
+   sodipodi:docname="custom-wifi-medium-symbolic.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs3" />
+  <sodipodi:namedview
+     id="namedview3"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1" />
+  <path
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#000000;stroke:none;stroke-linecap:butt;stroke-linejoin:miter;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1"
+     d="m 12,19 a 1,1 0 0 0 -1,1 1,1 0 0 0 1,1 h 0.0098 a 1,1 0 0 0 1,-1 1,1 0 0 0 -1,-1 z"
+     id="path1" />
+  <path
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#000000;stroke:none;stroke-linecap:butt;stroke-linejoin:miter;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1"
+     d="m 12,9.0058594 c -2.7826662,0 -5.5645512,1.0462796 -7.6992188,3.1386716 a 1,1 0 0 0 -0.015625,1.414063 1,1 0 0 0 1.4140625,0.01367 c 3.5075352,-3.438072 9.0940273,-3.438072 12.6015623,0 a 1,1 0 0 0 1.414063,-0.01367 1,1 0 0 0 -0.01563,-1.414063 C 17.564551,10.052139 14.782666,9.0058594 12,9.0058594 Z"
+     id="path2" />
+  <path
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#000000;stroke:none;stroke-linecap:butt;stroke-linejoin:miter;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1"
+     d="m 12,14.005859 c -1.518721,0 -3.03666,0.569449 -4.1992188,1.708985 a 1,1 0 0 0 -0.015625,1.414062 1,1 0 0 0 1.4140626,0.01367 c 1.5633172,-1.532358 4.0382452,-1.532358 5.6015622,0 a 1,1 0 0 0 1.414063,-0.01367 1,1 0 0 0 -0.01563,-1.414062 C 15.03666,14.575308 13.518721,14.005859 12,14.005859 Z"
+     id="path3" />
+</svg>

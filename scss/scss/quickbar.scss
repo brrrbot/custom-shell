@@ -1,0 +1,27 @@
+window.quick-bar {
+    background-color: transparent;
+    color: $fg-color;
+
+    .centerbox {
+        padding: 5px;
+        background-color: $bg-color;
+        border: 2px solid $fg-color;
+        border-radius: 12px;
+        box-shadow: 3px 3px 0px $fg-color;
+        margin: 8px;
+    }
+
+    button, menubutton {
+        border-radius: 6px;
+        transition: transform 0.1s ease;
+        background: $bg-color;
+
+        &:hover {
+            background-color: lighten($bg-color, 10%);
+        }
+
+        &:active {
+            transform: translate(1px, 1px);
+        }
+    }
+}

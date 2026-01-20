@@ -1,0 +1,76 @@
+// --- Window Background ---
+window.launcher-window {
+    background-color: rgba(0, 0, 0, 0.4); 
+}
+
+// --- Main Content Card ---
+.launcher-content {
+    background-color: $bg-color;
+    color: $fg-color;
+    
+    border: $border-width solid rgba($fg-color, 0.1);
+    border-radius: $radius;
+    box-shadow: 6px 6px 0px rgba(0, 0, 0, 0.5);
+    
+    padding: 16px;
+    min-width: 400px;
+}
+
+// --- Search Input ---
+.launcher-entry {
+    background-color: rgba($fg-color, 0.05);
+    color: $fg-color;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 12px;
+    margin-bottom: 8px;
+    caret-color: $active-bg;
+    placeholder {
+        color: rgba($fg-color, 0.5);
+    }
+}
+
+// --- Separator ---
+.launcher-content separator {
+    background: rgba($fg-color, 0.1);
+    margin: 8px 0;
+}
+
+// --- App List Items ---
+.app-item {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    color: $fg-color;
+    border-radius: 8px;
+    padding: 8px 12px;
+    transition: all 0.1s ease;
+    image {
+        -gtk-icon-size: 24px;
+    }
+    .app-name {
+        font-weight: bold;
+        font-size: 14px;
+    }
+    &:hover, &:focus {
+        background-color: $active-bg;
+        color: $active-fg;
+
+        image, label {
+            color: $active-fg;
+        }
+
+        .shortcut-label {
+            opacity: 0.8;
+            color: $active-fg;
+        }
+    }
+}
+
+// --- Shortcut Hint (Alt+1) ---
+.shortcut-label {
+    font-size: 11px;
+    font-weight: bold;
+    opacity: 0.4;
+    color: $fg-color;
+}

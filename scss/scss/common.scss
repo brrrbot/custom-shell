@@ -1,0 +1,29 @@
+// --- Global Reset for the Panel ---
+* {
+  font-family: "Fredoka", "Ubuntu", sans-serif;
+  font-weight: 600;
+}
+
+// --- Popover (Invisible Wrapper) ---
+popover {
+  // Make the container completely invisible
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+
+  // Remove the pointing arrow
+  > arrow {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    min-height: 0;
+    min-width: 0;
+  }
+
+  // Add padding here so the Calendar's shadow isn't cut off
+  > contents {
+    padding: 10px; 
+    background-color: transparent;
+  }
+}

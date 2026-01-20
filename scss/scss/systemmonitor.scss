@@ -1,0 +1,92 @@
+// --- Window & Container ---
+window.window {
+    background-color: transparent;
+}
+
+.monitor {
+    background-color: $bg-color;
+    color: $fg-color;
+    border: 2px solid $fg-color;
+    border-radius: 12px;
+    box-shadow: 3px 3px 0px $fg-color;
+    padding: 16px;
+    margin: 6px;
+}
+
+// --- Compact Card Layout ---
+.card {
+    background-color: rgba($fg-color, 0.05);
+    border-radius: 8px;
+    padding: 12px;
+    transition: all 0.2s;
+
+    &:hover {
+        background-color: rgba($fg-color, 0.08);
+        box-shadow: 0 2px 8px rgba($fg-color, 0.15);
+    }
+}
+
+// --- Metric Rows ---
+.metric-row {
+    padding: 8px 10px;
+    margin: 4px 0;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+
+    &:first-child { margin-top: 0; }
+    &:last-child { margin-bottom: 0; }
+
+    .icon {
+        font-size: 16px;
+        margin-right: 8px;
+        min-width: 20px;
+        transition: transform 0.3s ease;
+    }
+
+    &:hover .icon {
+        transform: scale(1.15);
+    }
+
+    .label {
+        font-weight: 600;
+        font-size: 12px;
+        opacity: 0.8;
+        text-transform: uppercase;
+        min-width: 80px;
+        letter-spacing: 0.5px;
+    }
+
+    .temp {
+        font-size: 16px;
+        font-weight: 900;
+        color: $fg-color;
+        min-width: 60px;
+    }
+
+    .value {
+        font-size: 11px;
+        font-weight: 600;
+        opacity: 0.7;
+    }
+}
+
+// --- Component Colors ---
+.metric-row:nth-child(1) {
+    .icon { color: #f7768e; }
+    .value { color: #f7768e; }
+}
+
+.metric-row:nth-child(2) {
+    .icon { color: #7dcfff; }
+    .value { color: #7dcfff; }
+}
+
+.metric-row:nth-child(3) {
+    .icon { color: #9ece6a; }
+    .value { color: #9ece6a; }
+}
+
+.metric-row:nth-child(4) {
+    .icon { color: #bb9af7; }
+    .value { color: #bb9af7; }
+}

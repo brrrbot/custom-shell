@@ -1,0 +1,128 @@
+// --- The Window Wrapper ---
+window.quick-setting-window {
+  background-color: transparent;
+}
+
+// --- The Main Panel Container ---
+.quick-setting-panel {
+  background-color: $bg-color;
+  color: $fg-color;
+  border: $border-width solid rgba($fg-color, 0.1);
+  box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.5);
+  
+  margin: 6px;
+  padding: 12px;
+}
+
+// --- Header ---
+.header-label {
+    font-weight: 900;
+    font-size: 16px;
+    color: $active-bg;
+}
+
+// --- Generic Button Styling ---
+.quick-setting-panel button {
+  background: transparent;
+  border: none;
+  color: $fg-color;
+  border-radius: 8px;
+  padding: 6px;
+  box-shadow: none;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background-color: rgba($fg-color, 0.1);
+  }
+}
+
+// --- Sliders Section ---
+.qs-sliders {
+  padding-top: 10px;
+  margin-top: 5px;
+  border-top: 1px solid rgba($fg-color, 0.1);
+}
+
+.quick-setting-panel scale {
+  padding: 0; 
+
+  trough {
+    min-height: 24px;
+    border-radius: 12px;
+    background-color: rgba(0, 0, 0, 0.4); 
+    border: 1px solid rgba($fg-color, 0.05);
+  }
+
+  highlight {
+    border-radius: 12px;
+    background-color: $active-bg;
+    box-shadow: 0 0 5px rgba($active-bg, 0.5);
+  }
+
+  slider {
+    min-width: 24px;
+    min-height: 24px;
+    margin: -12px;
+    background: transparent;
+    box-shadow: none;
+  }
+}
+
+// --- QS Grid Tiles (The Buttons) ---
+.qs-tile {
+  background-color: rgba($fg-color, 0.05); 
+  color: $fg-color;
+  border-radius: 10px;
+  border: 1px solid rgba($fg-color, 0.05);
+  padding: 10px 12px;
+  min-height: 48px;
+
+  .arrow-icon {
+    opacity: 0;
+    transition: opacity 0.2s;
+  }
+  
+  &:hover {
+    background-color: rgba($fg-color, 0.1);
+    .arrow-icon { opacity: 0.5; }
+  }
+
+  // Active State (Bluetooth On / Wifi On)
+  &.active {
+    background-color: $active-bg;
+    color: $active-fg;
+    border-color: $active-bg;
+
+    .arrow-icon { 
+        color: $active-fg; 
+        opacity: 0.5; 
+    }
+    
+    .tile-title, .tile-subtitle, label, image {
+        color: $active-fg;
+    }
+
+    &:hover {
+        background-color: lighten($active-bg, 5%);
+    }
+  }
+
+  .tile-title {
+    font-weight: bold;
+    font-size: 13px;
+  }
+  
+  .tile-subtitle {
+    font-size: 11px;
+    opacity: 0.7;
+    margin-top: -2px;
+  }
+}
+
+// --- Submenu Headers ---
+.quick-setting-panel .sub-menu label:first-child {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: $active-bg;
+}
