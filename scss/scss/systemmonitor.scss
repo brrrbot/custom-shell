@@ -9,7 +9,7 @@ window.window {
     border: 2px solid $fg-color;
     border-radius: 12px;
     box-shadow: 3px 3px 0px $fg-color;
-    padding: 16px;
+    padding: 6px;
     margin: 6px;
 }
 
@@ -17,7 +17,7 @@ window.window {
 .card {
     background-color: rgba($fg-color, 0.05);
     border-radius: 8px;
-    padding: 12px;
+    padding: 6px;
     transition: all 0.2s;
 
     &:hover {
@@ -28,8 +28,8 @@ window.window {
 
 // --- Metric Rows ---
 .metric-row {
-    padding: 8px 10px;
-    margin: 4px 0;
+    padding: 4px 6px;
+    margin: 2px 0;
     border-radius: 6px;
     transition: all 0.3s ease;
 
@@ -37,9 +37,9 @@ window.window {
     &:last-child { margin-bottom: 0; }
 
     .icon {
-        font-size: 16px;
-        margin-right: 8px;
-        min-width: 20px;
+        font-size: 14px;
+        margin-right: 6px;
+        min-width: 16px;
         transition: transform 0.3s ease;
     }
 
@@ -49,18 +49,18 @@ window.window {
 
     .label {
         font-weight: 600;
-        font-size: 12px;
+        font-size: 10px;
         opacity: 0.8;
         text-transform: uppercase;
-        min-width: 80px;
+        min-width: 45px;
         letter-spacing: 0.5px;
     }
 
     .temp {
-        font-size: 16px;
+        font-size: 9px;
         font-weight: 900;
         color: $fg-color;
-        min-width: 60px;
+        min-width: 35px;
     }
 
     .value {
