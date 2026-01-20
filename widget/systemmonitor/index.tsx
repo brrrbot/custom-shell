@@ -27,7 +27,11 @@ export default function SystemMonitor(gdkmonitor: Gdk.Monitor) {
             marginTop={5}
             marginLeft={10}
         >
-            <box class="monitor card fancy-card" orientation={Gtk.Orientation.VERTICAL} spacing={8}>
+            <box 
+                class="monitor card fancy-card" 
+                orientation={Gtk.Orientation.VERTICAL} 
+                spacing={3}
+            >
                 <CpuStats />
                 <GpuStats />
                 <MemStats />
