@@ -10,3 +10,7 @@ export async function execScript(scriptName: string): Promise<string> {
         return "";
     }
 }
+
+export function updateHistory(current: number[], newValue: number): number[] {
+    return [...current.slice(1), newValue];
+}

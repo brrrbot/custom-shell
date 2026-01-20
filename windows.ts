@@ -4,7 +4,7 @@ import Bar from "./widget/bar/index";
 import QuickSettingPanel from "./widget/quicksetting/index";
 import DesktopClock from "./widget/clock/clock";
 import Applauncher from "./widget/applauncher/index";
-import SystemMonitor from "./widget/systemmonitor/SystemMonitor";
+import SystemMonitor from "./widget/systemmonitor/index";
 import Quickbar from "./widget/quickbar/index";
 import { PopupWindow } from "./widget/notification";
 import { MediaPlayerWindow } from "./widget/mediaplayer";
