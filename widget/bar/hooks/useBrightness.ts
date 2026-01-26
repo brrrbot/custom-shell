@@ -1,5 +1,5 @@
 import { createBinding } from "gnim";
-import Brightness from "../../utils/Brightness";
+import Brightness from "../../services/Brightness";
 import { MaybeAccessor } from "../types";
 import { getBrightnessIcon } from "../icons/brightness";
 
